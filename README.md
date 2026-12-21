@@ -56,7 +56,7 @@ python3 examples/simulate_flip.py        # 端到端演示：完整翻转 + 注�
 python3 -m unittest discover -s tests -v # 单元测试
 ```
 
-作为库使用：
+作为库使用（先 `pip install -e .`，或把 `src` 加入 `PYTHONPATH`）：
 
 ```python
 from bot_handover import Ledger, build_package, verify_package, build_ack, FlipStateMachine
